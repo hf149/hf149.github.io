@@ -7,4 +7,3 @@
 Hironobu Fujiyoshi’s profile, research, teaching and academic background at Chubu University.
 
 - [中部大学 教員情報](https://research-db.chubu.ac.jp/chbhp/KgApp/k03/resid/S001997)
-- [プロフィール写真の出典（MPRG）](https://mprg.jp/about)
